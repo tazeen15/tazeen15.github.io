@@ -29,10 +29,4 @@ It is a simplified teaching model. It contains no customer data and does not con
 
 It is plain HTML, CSS and JavaScript, with no framework or build step. To run it, open `index.html` in a browser.
 
-## Credits
-
-- Visual style based on the [Folio](https://themewagon.com/themes/folio-html/) template by Laurent Begey
-- Built with help from Claude, an AI assistant by Anthropic
-- Licences are in [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md)
-
 This is a personal project. It is not affiliated with or endorsed by Hewlett Packard Enterprise.
