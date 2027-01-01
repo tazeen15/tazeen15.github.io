@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tazeen Sayed | HPE Storage, SimpliVity and VMware Support Engineer</title>
+    <meta
+      name="description"
+      content="Tazeen Sayed is a Technical Solutions Consultant at HPE. L2 support for 3PAR, Primera, Alletra and SimpliVity, with SAN, VMware, backup and recovery."
+    />
+    <link rel="canonical" href="https://tazeen15.github.io/" />
+    <meta name="google-site-verification" content="RCPznTPBKyC0iCLKPkSHqFpccHE4oxHgTBI2s9ueNCk" />
+
+    <!-- Link previews -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Tazeen Sayed | HPE Storage, SimpliVity and VMware Support Engineer" />
+    <meta
+      property="og:description"
+      content="L2 support for HPE 3PAR, Primera, Alletra and SimpliVity, with SAN, VMware, backup and recovery."
+    />
+    <meta property="og:url" content="https://tazeen15.github.io/" />
+    <meta property="og:image" content="https://tazeen15.github.io/preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Tazeen Sayed, storage and SimpliVity support" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="favicon.png?v=2" type="image/png" sizes="192x192" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="favicon.png?v=2" />
+    <meta name="theme-color" content="#ff6b2b" />
+
+    <link rel="preload" href="fonts/pt-sans-bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/dm-sans-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/theme.js"></script>
+    <script src="js/storage-demo.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://tazeen15.github.io/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Tazeen Sayed",
+          "url": "https://tazeen15.github.io/",
+          "image": "https://tazeen15.github.io/preview.png",
+          "jobTitle": "Technical Solutions Consultant",
+          "worksFor": { "@type": "Organization", "name": "Hewlett Packard Enterprise" },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Pune",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
+          },
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "AISSMS Institute of Information Technology" },
+            { "@type": "CollegeOrUniversity", "name": "Cusrow Wadia Institute of Technology" }
+          ],
+          "knowsAbout": [
+            "HPE 3PAR",
+            "HPE Primera",
+            "HPE Alletra",
+            "HPE SimpliVity",
+            "HPE ProLiant",
+            "Brocade Fibre Channel SAN",
+            "VMware vSphere",
+            "Backup and recovery",
+            "Root cause analysis",
+            "Ansible",
+            "PowerShell",
+            "Python"
+          ],
+          "sameAs": ["https://www.linkedin.com/in/tazeen-sayed-3b03571a1", "https://github.com/tazeen15"]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header" id="header">
+      <nav class="container" aria-label="Main">
+        <a class="logo" href="#top">tazeen<span>sayed</span></a>
+        <ul id="menu">
+          <li><a href="#profile">Profile</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#lab">Demo</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="header-tools">
+          <button
+            class="icon-button"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch between light and dark"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.800A9 9 0 1 1 11.200 3 7 7 0 0 0 21 12.800z" /></svg
+            ><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.400 1.400m11.200 11.200L19 19M5 19l1.400-1.400M17.600 6.400 19 5"
+              />
+            </svg></button
+          ><button
+            class="icon-button menu-button"
+            id="menu-button"
+            type="button"
+            aria-label="Menu"
+            aria-expanded="false"
+            aria-controls="menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </nav>
+      <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-layout">
+          <div>
+            <p class="hero-role">Technical Solutions Consultant at Hewlett Packard Enterprise</p>
+            <h1>Hi, I’m <span>Tazeen Sayed</span></h1>
+            <p class="hero-intro">
+              When enterprise storage fails, I trace the problem to its root cause and restore service for
+              customers. I specialise in <strong>HPE 3PAR, Primera, Alletra and SimpliVity</strong>, with
+              <span class="no-break">hands-on</span> experience in SAN, VMware, and backup and recovery.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-solid" href="#experience">View my experience</a
+              ><a class="button" href="mailto:tazeen.sayed.1503@gmail.com">Email me</a
+              ><a class="button" href="https://www.linkedin.com/in/tazeen-sayed-3b03571a1">LinkedIn</a>
+            </div>
+            <a class="demo-link" href="#lab">Try the 3PAR fault demo</a>
+          </div>
+          <figure class="portrait">
+            <img
+              src="images/tazeen-sayed.webp"
+              width="485"
+              height="524"
+              fetchpriority="high"
+              alt="Portrait of Tazeen Sayed"
+            />
+            <figcaption>Best Performer, HPE Q4 FY25</figcaption>
+          </figure>
+        </div>
+        <div class="container">
+          <dl class="results">
+            <div>
+              <dt>Customer satisfaction</dt>
+              <dd>100%</dd>
+            </div>
+            <div>
+              <dt>Dissatisfied responses to date</dt>
+              <dd>Zero</dd>
+            </div>
+            <div>
+              <dt>Average monthly turnaround</dt>
+              <dd>&lt; 20 hours</dd>
+            </div>
+            <div>
+              <dt>HPE awards in FY25</dt>
+              <dd>2</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section section-tinted" id="profile">
+        <div class="container profile">
+          <h2 class="section-title">Profile</h2>
+          <div>
+            <p class="profile-lead">
+              More than two years at HPE, keeping enterprise storage and hyperconverged infrastructure running
+              in production.
+            </p>
+            <p>
+              My work covers SAN troubleshooting, VMware virtualisation, backup and recovery, firmware
+              upgrades and root cause analysis. I also automate infrastructure tasks with Python, PowerShell
+              and Ansible.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <h2 class="section-title">Experience</h2>
+          <div class="grid grid-2">
+            <article class="card job job-current reveal">
+              <h3>Technical Solutions Consultant, L2 Storage and HPE SimpliVity HCI Support</h3>
+              <p class="employer">
+                Hewlett Packard Enterprise GlobalSoft, Pune. September 2024 to present. Progressed from L1 to
+                L2 storage support.
+              </p>
+              <div class="duties">
+                <div>
+                  <h4>Enterprise storage, L1 to L2</h4>
+                  <ul>
+                    <li>
+                      Resolve complex escalated cases across 3PAR, Primera and Alletra arrays, tracing
+                      hardware, firmware, software and configuration faults to root cause within SLA.
+                    </li>
+                    <li>
+                      Isolate FC, iSCSI and Brocade SAN fabric faults, including zoning checks, to restore
+                      host-to-array connectivity.
+                    </li>
+                    <li>
+                      Act on alert-triggered proactive cases through remote array access, fixing risks before
+                      customers are affected.
+                    </li>
+                    <li>
+                      Manage disk, controller, power supply and cable failures, coordinating part replacement
+                      with field engineers.
+                    </li>
+                    <li>
+                      Review L1 findings on escalations and guide next steps. Earlier handled L1 break-fix
+                      cases, escalating with complete logs from SSMC and HPE Service Processor.
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>HPE SimpliVity, end-to-end ownership</h4>
+                  <ul>
+                    <li>
+                      Own enterprise customer cases from first contact to closure across compute, storage,
+                      network and virtualisation.
+                    </li>
+                    <li>
+                      Troubleshoot OVC failures, node health, cluster membership and federation issues, and
+                      support host deployment.
+                    </li>
+                    <li>Configure and verify backup policies, and resolve backup and restore failures.</li>
+                    <li>
+                      Schedule and carry out firmware upgrades, patching and system recovery through iLO and
+                      vCenter, validating health afterwards.
+                    </li>
+                    <li>
+                      Diagnose ProLiant hardware faults through iLO, arrange part replacements and confirm
+                      stability after repair.
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Incidents and team</h4>
+                  <ul>
+                    <li>
+                      Coordinate outage recovery with customers, field engineers and HPE engineering,
+                      analysing SimpliVity support captures and iLO AHS logs and raising product defects.
+                    </li>
+                    <li>
+                      Use InfoSight telemetry to track performance and capacity, spot recurring issues and
+                      recommend preventive action.
+                    </li>
+                    <li>
+                      Train and mentor new joiners on HPE SimpliVity so they are ready for live cases sooner.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="card job reveal">
+              <h3>Technical Solutions Consultant, Intern</h3>
+              <p class="employer">Hewlett Packard Enterprise GlobalSoft, Pune. February to August 2024.</p>
+              <ul>
+                <li>
+                  Led an intern team building a data centre management application, owning backend development
+                  and system integration.
+                </li>
+                <li>
+                  Automated server and equipment data collection using Python, PowerShell and Ansible with the
+                  Redfish API.
+                </li>
+                <li>
+                  Delivered real-time device health views and a workflow for reserving and approving hardware.
+                </li>
+              </ul>
+            </article>
+            <article class="card job reveal">
+              <h3>Full Stack Web Developer, Intern</h3>
+              <p class="employer">NullClass, remote. December 2022 to April 2023.</p>
+              <ul>
+                <li>
+                  Developed a Q&amp;A platform on the MERN stack with secure user authentication and
+                  authorisation.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tinted" id="lab">
+        <div class="container">
+          <div class="lab">
+            <h2>Break something. I’ll show you how I’d find it.</h2>
+            <p class="lead">
+              This is a simplified <strong>HPE 3PAR</strong> setup: one ESXi host, two Brocade fabrics and a
+              two-node 3PAR array. Cause one fault, or stack several.
+            </p>
+            <div class="faults">
+              <button type="button" class="btn" data-fault="cable" aria-pressed="false">Pull a cable</button
+              ><button type="button" class="btn" data-fault="zone" aria-pressed="false">
+                Break the zoning</button
+              ><button type="button" class="btn" data-fault="node" aria-pressed="false">
+                Fail a 3PAR node</button
+              ><button type="button" class="btn" id="fix" disabled>Repair everything</button>
+            </div>
+            <div class="demo">
+              <div>
+                <svg id="rig" role="img" aria-label="HPE 3PAR storage diagram"></svg>
+                <ul class="key">
+                  <li><i class="key-live"></i>Carrying data</li>
+                  <li><i class="key-idle"></i>Connected, no data</li>
+                  <li><i class="key-broken"></i>Broken</li>
+                </ul>
+                <p class="note">
+                  Assumes Persistent Ports is on, and each 3PAR port and its partner are on the same fabric.
+                </p>
+              </div>
+              <div>
+                <div aria-live="polite">
+                  <p class="state" id="state"></p>
+                  <p class="advice" id="advice"></p>
+                </div>
+                <div class="diagnosis" id="diag"></div>
+                <noscript><p>Turn on JavaScript to use this demo.</p></noscript>
+              </div>
+            </div>
+            <details class="all-paths">
+              <summary>Show all four paths from host to 3PAR</summary>
+              <table class="routes">
+                <thead>
+                  <tr>
+                    <th>Host port</th>
+                    <th>Fabric</th>
+                    <th>3PAR port</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="routes"></tbody>
+              </table>
+            </details>
+          </div>
+          <div class="methods">
+            <h2 class="section-title">Two jobs I do carefully, every time</h2>
+            <p class="lead">
+              Customer cases are confidential, so these are my general methods for HPE SimpliVity, with no
+              customer data.
+            </p>
+            <div class="grid grid-2">
+              <article class="card reveal">
+                <h3>When backups start failing</h3>
+                <ol class="steps">
+                  <li>
+                    <span>Find the pattern: one VM, one policy, or everything going to one destination.</span>
+                  </li>
+                  <li>
+                    <span
+                      >Check that every OmniStack Virtual Controller is up and the federation is
+                      connected.</span
+                    >
+                  </li>
+                  <li><span>Check the policy: its schedule, destination cluster and retention.</span></li>
+                  <li><span>Check free capacity at both ends, and the network between them.</span></li>
+                  <li>
+                    <span
+                      >After the fix, run a backup and restore it as a new VM. It is proven only when it
+                      restores.</span
+                    >
+                  </li>
+                </ol>
+              </article>
+              <article class="card reveal">
+                <h3>When a cluster needs upgrading</h3>
+                <ol class="steps">
+                  <li>
+                    <span
+                      >Confirm the firmware, hypervisor and SimpliVity versions are supported together.</span
+                    >
+                  </li>
+                  <li>
+                    <span
+                      >Confirm VMs are storage HA compliant, backups are current and iLO shows no
+                      faults.</span
+                    >
+                  </li>
+                  <li>
+                    <span
+                      >Take one node at a time, and shut down its virtual controller properly before any
+                      reboot.</span
+                    >
+                  </li>
+                  <li><span>Wait for VMs to return to HA compliance before starting the next node.</span></li>
+                  <li><span>Finish with a health check of hardware, federation and backups.</span></li>
+                </ol>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="skills">
+            <div class="skill-group reveal">
+              <h3>Enterprise storage and SAN</h3>
+              <ul class="tags">
+                <li>HPE 3PAR</li>
+                <li>Primera</li>
+                <li>Alletra 9000</li>
+                <li>Alletra MP</li>
+                <li>SSMC</li>
+                <li>HPE Service Processor</li>
+                <li>Brocade FC SAN</li>
+                <li>Zoning</li>
+                <li>Fibre Channel</li>
+                <li>iSCSI</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Server and HCI</h3>
+              <ul class="tags">
+                <li>ProLiant DL380</li>
+                <li>ProLiant DL325</li>
+                <li>HPE iLO</li>
+                <li>HPE SimpliVity</li>
+                <li>OmniStack Virtual Controller</li>
+                <li>Federation management</li>
+                <li>Host deployment</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Virtualisation and platforms</h3>
+              <ul class="tags">
+                <li>VMware vSphere</li>
+                <li>ESXi</li>
+                <li>vCenter</li>
+                <li>Windows</li>
+                <li>Linux</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Data protection</h3>
+              <ul class="tags">
+                <li>Backup policy management</li>
+                <li>Backup and restore</li>
+                <li>System recovery</li>
+                <li>Recovery point protection</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Operations and ITSM</h3>
+              <ul class="tags">
+                <li>L2 technical support</li>
+                <li>ITIL incident management</li>
+                <li>SLA management</li>
+                <li>Escalation handling</li>
+                <li>Break-fix</li>
+                <li>Root cause analysis</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Monitoring and maintenance</h3>
+              <ul class="tags">
+                <li>HPE InfoSight</li>
+                <li>Predictive alerts</li>
+                <li>Log analysis</li>
+                <li>Firmware upgrades</li>
+                <li>Patching</li>
+                <li>Health validation</li>
+              </ul>
+            </div>
+            <div class="skill-group reveal">
+              <h3>Automation and development</h3>
+              <ul class="tags">
+                <li>Python</li>
+                <li>PowerShell</li>
+                <li>Ansible</li>
+                <li>Redfish API</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>MERN stack</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tinted" id="projects">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <div class="grid grid-2">
+            <article class="card card-lift project reveal">
+              <ul class="tags">
+                <li class="tag-main">Automation</li>
+                <li>Python</li>
+                <li>PowerShell</li>
+                <li>Ansible</li>
+                <li>Redfish API</li>
+              </ul>
+              <h3>Data centre management application</h3>
+              <p class="card-subtitle">HPE internship, 2024</p>
+              <p>
+                Shows power status, IP address and rack position for each device, with hardware reservation
+                and approval.
+              </p>
+            </article>
+            <article class="card card-lift project reveal">
+              <ul class="tags">
+                <li class="tag-main">Security</li>
+                <li>Java</li>
+                <li>MySQL</li>
+                <li>Apache Tomcat</li>
+                <li>RSA</li>
+                <li>SHA-256</li>
+              </ul>
+              <h3>E-voting system using blockchain</h3>
+              <p class="card-subtitle">Academic project, April 2024</p>
+              <p>
+                Tamper-resistant voting with voter authentication, duplicate-vote prevention and automated
+                tallying.
+              </p>
+            </article>
+            <article class="card card-lift project reveal">
+              <ul class="tags">
+                <li class="tag-main">Web</li>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MongoDB</li>
+              </ul>
+              <h3>Q&amp;A platform</h3>
+              <p class="card-subtitle">NullClass internship, 2023</p>
+              <p>A Stack Overflow-style site with secure sign-in.</p>
+            </article>
+            <article class="card card-lift project reveal">
+              <ul class="tags">
+                <li class="tag-main">Tracking</li>
+                <li>PHP</li>
+                <li>NFC</li>
+                <li>RFID</li>
+              </ul>
+              <h3>Oxygen cylinder track and trace</h3>
+              <p class="card-subtitle">Academic project, December 2021</p>
+              <p>Traces cylinders from manufacturing to hospital delivery.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="research">
+        <div class="container">
+          <h2 class="section-title">Talk and publication</h2>
+          <div class="grid grid-2">
+            <article class="card card-lift paper reveal">
+              <span class="paper-type">Talk</span>
+              <h3>Protecting Recovery Points Against Ransomware on HPE SimpliVity for vSphere</h3>
+              <p>Selected to present in a programme that identifies top technical talent.</p>
+              <p class="paper-source">HPE Tech Titans</p>
+            </article>
+            <article class="card card-lift paper reveal">
+              <span class="paper-type">Publication</span>
+              <h3>A Blockchain-Based E-Voting System Integrating SHA-256, PoW and RSA Encryption</h3>
+              <p>ICT for Intelligent Systems: Proceedings of ICTIS 2024, LNNS Vol. 1110.</p>
+              <p class="paper-source">
+                Springer, 2024. <a href="https://doi.org/10.1007/978-981-97-6678-9_46">Read the paper</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tinted" id="awards">
+        <div class="container">
+          <h2 class="section-title">Awards and achievements</h2>
+          <div class="grid grid-2">
+            <article class="card card-lift award award-main reveal">
+              <svg class="award-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M8.500 13 7 22l5-3 5 3-1.500-9" />
+              </svg>
+              <h3>Best Performer</h3>
+              <p class="card-subtitle">HPE, Q4 FY25</p>
+              <p>For demonstrating the HPE behaviour “Obsess over customers”.</p>
+            </article>
+            <article class="card card-lift award award-main reveal">
+              <svg class="award-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="m12 2.500 2.900 6 6.600.9-4.800 4.600 1.200 6.500-5.900-3.200-5.900 3.200 1.200-6.500L2.500 9.400l6.600-.9z"
+                />
+              </svg>
+              <h3>Superstar Award</h3>
+              <p class="card-subtitle">HPE, H1 FY25</p>
+              <p>For delivering remarkable value and excellence.</p>
+            </article>
+            <article class="card card-lift award reveal">
+              <svg class="award-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m3 17 6-6 4 4 8-8M15 7h6v6" />
+              </svg>
+              <h3>Fast-track growth</h3>
+              <p class="card-subtitle">Within 12 months</p>
+              <p>
+                Moved from Hybrid Cloud support to L2 storage and HCI support, recognised for technical depth
+                and communication.
+              </p>
+            </article>
+            <article class="card card-lift award reveal">
+              <svg class="award-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z" />
+              </svg>
+              <h3>Customer appreciation</h3>
+              <p class="card-subtitle">Written commendations</p>
+              <p>From several enterprise customers, with all performance KPIs consistently met.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section education" id="education">
+        <div class="container">
+          <div class="education-columns">
+            <div>
+              <h2 class="section-title">Education</h2>
+              <ul>
+                <li>
+                  <h3>B.E. Computer Engineering</h3>
+                  <p>AISSMS Institute of Information Technology, Pune</p>
+                  <p>December 2021 to April 2024. CGPA 7.65/10</p>
+                </li>
+                <li>
+                  <h3>Diploma in Computer Engineering</h3>
+                  <p>Cusrow Wadia Institute of Technology, Pune</p>
+                  <p>August 2018 to June 2021. CGPA 9.60/10</p>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="section-title">Certifications and training</h2>
+              <ul>
+                <li>
+                  <h3>HPE L2 Mentorship Program</h3>
+                  <p>Formally certified, leading to the L2 storage support role</p>
+                </li>
+                <li>
+                  <h3>HPE ProLiant DL365, DL385 and Gen10 Plus family</h3>
+                  <p>Certificate of completion</p>
+                </li>
+                <li>
+                  <h3>CompTIA hands-on labs</h3>
+                  <p>
+                    Lab training in Network+, Server+ <span class="no-break">(SK0-005)</span> and A+ Core 1
+                    <span class="no-break">(220-1101)</span>
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact">
+            <div>
+              <p class="contact-label">Get in touch</p>
+              <h2 class="section-title">Let’s work<br />together</h2>
+              <p class="contact-intro">
+                Have a question about enterprise storage, HPE SimpliVity or my work? Send me a message. I’m
+                based in Pune, India.
+              </p>
+              <div class="contact-links">
+                <a href="mailto:tazeen.sayed.1503@gmail.com"
+                  ><span class="contact-icon"
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                      /></svg></span
+                  >tazeen.sayed.1503@gmail.com</a
+                ><a href="https://www.linkedin.com/in/tazeen-sayed-3b03571a1"
+                  ><span class="contact-icon contact-icon-solid"
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                      /></svg></span
+                  >linkedin.com/in/tazeen-sayed-3b03571a1</a
+                ><a href="https://github.com/tazeen15"
+                  ><span class="contact-icon contact-icon-solid"
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                      /></svg></span
+                  >github.com/tazeen15</a
+                >
+              </div>
+            </div>
+            <form id="message-form" class="contact-form">
+              <div class="field field-half">
+                <label for="name">Name <span aria-hidden="true">*</span></label
+                ><input
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="Jane Smith"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="field field-half">
+                <label for="email">Email <span aria-hidden="true">*</span></label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="jane@company.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="subject">Subject</label
+                ><input id="subject" name="subject" type="text" placeholder="Storage support role" />
+              </div>
+              <div class="field">
+                <label for="message">Message <span aria-hidden="true">*</span></label
+                ><textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="button button-submit">Send message →</button>
+              <p id="form-note" role="status">This opens your email app with the message filled in.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © <span id="year">2027</span> Tazeen Sayed. Views are my own and do not represent Hewlett Packard
+          Enterprise.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
